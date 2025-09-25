@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+*.wav
+*.jpg
+*.png
+*.onnx
+*.pt
+*.bin
+*.ckpt
