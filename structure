@@ -1,0 +1,14 @@
+Multimodal-TTS/
+├── multimodal_audio/
+│   ├── package.xml
+│   ├── setup.py
+│   ├── resource/
+│   │   └── multimodal_audio
+│   ├── multimodal_audio
+│   │   ├── __init__.py
+│   │   ├── audio_capture_node.py   # Jetson Nano
+│   │   ├── stt_node.py             # PC
+│   │   └── tts_node.py             # Jetson Nano
+│   └── launch/
+│       └── audio_system.launch.py
+

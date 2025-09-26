@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>multimodal_audio</name>
+  <version>0.0.1</version>
+  <description>Audio pipeline para asistente multimodal en la Jetson Nano.</description>
+
+  <maintainer email="pablo@example.com">Pablo Moraes</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>audio_common_msgs</exec_depend>
+</package>
