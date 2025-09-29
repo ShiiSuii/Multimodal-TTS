@@ -15,12 +15,14 @@ setup(
     install_requires=['setuptools'],
     zip_safe=True,
     maintainer='pablo',
-    maintainer_email='pablo@example.com',
-    description='Audio pipeline para asistente multimodal en PC.',
+    maintainer_email='pablo@pop-os.local',
+    description='Paquete principal Master para el sistema multimodal',
     license='MIT',
+    tests_require=['pytest'],
     entry_points={
         'console_scripts': [
             'stt_node = multimodal_audio.stt_node:main',
         ],
     },
 )
+

@@ -1,9 +1,16 @@
+# ROS2 build/colcon
+build/
+install/
+log/
+
+# Python
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
-.env
-venv/
+*.egg-info/
+.venv/
+.env/
 *.wav
 *.jpg
 *.png
@@ -11,3 +18,15 @@ venv/
 *.pt
 *.bin
 *.ckpt
+
+
+# VSCode / PyCharm / IDE
+.vscode/
+.idea/
+
+# Archivos temporales
+*.swp
+*.swo
+.DS_Store
+
+source
